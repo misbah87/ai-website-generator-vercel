@@ -1,0 +1,487 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+/* ===============================
+   Templates – Lovable-style UI
+================================ */
+
+.templates-section {
+  max-width: 1200px;
+  margin: 0 auto 40px;
+}
+
+.templates-title {
+  text-align: center;
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+
+.templates-scroll {
+  display: flex;
+  gap: 16px;
+  overflow-x: auto;
+  padding: 8px 2px 14px;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  -webkit-overflow-scrolling: touch;
+}
+
+.templates-scroll::-webkit-scrollbar {
+  height: 6px;
+}
+
+.templates-scroll::-webkit-scrollbar-thumb {
+  background: #555;
+  border-radius: 10px;
+}
+
+/* ===============================
+   Template Card
+================================ */
+
+.template-card {
+  min-width: 260px;
+  background: #111;
+  border: 2px solid #222;
+  border-radius: 18px;
+  padding: 14px;
+  cursor: pointer;
+  scroll-snap-align: start;
+  transition: transform 0.25s ease, border 0.25s ease, box-shadow 0.25s ease;
+}
+
+.template-card:hover {
+  transform: translateY(-6px);
+  border-color: #666;
+}
+
+/* ✅ Selected highlight */
+.template-card.active {
+  border-color: #7c3aed;
+  box-shadow: 0 0 0 3px rgba(124, 58, 237, 0.35);
+}
+
+/* ===============================
+   Preview Base
+================================ */
+
+.template-preview {
+  height: 150px;
+  border-radius: 14px;
+  padding: 10px;
+  margin-bottom: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+/* ===============================
+   Preview Variants
+================================ */
+
+/* Portfolio */
+.preview-portfolio {
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+}
+
+/* SaaS */
+.preview-saas {
+  background: linear-gradient(135deg, #4f46e5, #9333ea);
+}
+
+/* Blog */
+.preview-blog {
+  background: linear-gradient(135deg, #065f46, #10b981);
+}
+
+/* Ecommerce */
+.preview-ecom {
+  background: linear-gradient(135deg, #7c2d12, #ea580c);
+}
+
+.preview-bar {
+  height: 10px;
+  width: 60%;
+  background: rgba(255, 255, 255, 0.75);
+  border-radius: 6px;
+}
+
+.preview-box {
+  flex: 1;
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 8px;
+}
+
+/* ===============================
+   Text
+================================ */
+
+.template-title {
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.template-desc {
+  font-size: 13px;
+  color: #aaa;
+}
+
+
+
+/* ....... */
+
+
+/* ===============================
+   GLOBAL RESET + FONTS
+================================ */
+/* @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap'); */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', system-ui, sans-serif;
+  background: #0a0a0a;
+  color: #fff;
+}
+
+/* ===============================
+   APP SHELL
+================================ */
+.app-shell {
+  display: flex;
+  min-height: 100vh;
+  overflow: hidden;
+}
+
+/* ===============================
+   SIDEBAR
+================================ */
+.sidebar {
+  width: 260px;
+  background: linear-gradient(180deg, #0e0e0e, #070707);
+  border-right: 1px solid #222;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+}
+
+.user-email {
+  font-size: 13px;
+  color: #aaa;
+  margin-top: 6px;
+}
+
+.sidebar-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.sidebar-btn {
+  background: #111;
+  border: 1px solid #222;
+  color: #fff;
+  padding: 10px 14px;
+  border-radius: 12px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.sidebar-btn:hover {
+  background: #1a1a1a;
+  transform: translateX(3px);
+}
+
+/* ===============================
+   MAIN CONTENT
+================================ */
+.main-content {
+  flex: 1;
+  overflow-y: auto;
+  padding: 32px;
+  scroll-behavior: smooth;
+}
+
+/* ===============================
+   TOP BAR
+================================ */
+.top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.page-title {
+  font-size: 40px;
+  font-weight: 800;
+  letter-spacing: -1px;
+}
+
+.login-btn {
+  background: #111;
+  border: 1px solid #333;
+  padding: 8px 14px;
+  border-radius: 10px;
+  color: #fff;
+  cursor: pointer;
+}
+
+/* ===============================
+   INFO BUTTON
+================================ */
+.info-btn {
+  margin: 18px 0 28px;
+  background: #111;
+  border: 1px solid #333;
+  padding: 8px 16px;
+  border-radius: 10px;
+  font-size: 14px;
+  color: #fff;
+}
+
+/* ===============================
+   TEMPLATES CAROUSEL
+================================ */
+.templates-scroll {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  padding-bottom: 16px;
+  scroll-snap-type: x mandatory;
+}
+
+.templates-scroll::-webkit-scrollbar {
+  height: 6px;
+}
+.templates-scroll::-webkit-scrollbar-thumb {
+  background: #333;
+  border-radius: 6px;
+}
+
+.template-card {
+  min-width: 240px;
+  background: #0f0f0f;
+  border: 1px solid #222;
+  border-radius: 18px;
+  padding: 16px;
+  cursor: pointer;
+  scroll-snap-align: start;
+  transition: all 0.3s ease;
+}
+
+.template-card:hover {
+  transform: translateY(-6px);
+  border-color: #444;
+}
+
+.template-card.active {
+  border-color: #fff;
+}
+
+.template-title {
+  font-weight: 600;
+  margin-top: 10px;
+}
+
+.template-desc {
+  font-size: 13px;
+  color: #aaa;
+}
+
+/* ===============================
+   TEMPLATE PREVIEW MOCK
+================================ */
+.template-preview {
+  height: 120px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #1a1a1a, #0b0b0b);
+  padding: 10px;
+}
+
+.preview-bar {
+  height: 8px;
+  width: 60%;
+  background: #333;
+  border-radius: 6px;
+  margin-bottom: 8px;
+}
+
+.preview-box {
+  height: 14px;
+  background: #222;
+  border-radius: 6px;
+  margin-bottom: 6px;
+}
+
+/* ===============================
+   PROMPT BOX
+================================ */
+.prompt-box {
+  max-width: 720px;
+  margin: 32px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.prompt-box textarea {
+  background: #0f0f0f;
+  border: 1px solid #333;
+  border-radius: 16px;
+  padding: 16px;
+  color: #fff;
+  font-size: 15px;
+  resize: none;
+}
+
+.prompt-box button {
+  background: #fff;
+  color: #000;
+  padding: 14px;
+  border-radius: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+/* ===============================
+   EDITOR + PREVIEW
+================================ */
+/* .editor-preview {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  margin-top: 40px;
+} */
+.editor-preview {
+  display: grid;
+  grid-template-columns: 1fr 1.3fr; /* give preview more space */
+  gap: 24px;
+  margin-top: 40px;
+}
+
+.code-editor {
+  background: #0f0f0f;
+  border-radius: 18px;
+  min-height: 420px;
+}
+
+/* .preview-frame {
+  background: #fff;
+  border-radius: 18px;
+  min-height: 420px;
+  border: none;
+} */
+.preview-frame {
+  background: #fff;
+  border-radius: 18px;
+  border: none;
+
+  /* IMPORTANT PART */
+  width: 100%;
+  height: 80vh;          /* BIG, clear preview */
+  min-height: 600px;     /* prevents small box */
+}
+
+/* ===============================
+   ACTION BUTTONS
+================================ */
+.action-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+  margin: 32px 0;
+}
+
+.action-buttons button {
+  padding: 12px 18px;
+  border-radius: 14px;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+}
+
+.action-buttons button:nth-child(1) {
+  background: #22c55e;
+}
+.action-buttons button:nth-child(2) {
+  background: #3b82f6;
+  color: #fff;
+}
+.action-buttons button:nth-child(3) {
+  background: #7c3aed;
+  color: #fff;
+}
+
+/* ===============================
+   RESPONSIVE
+================================ */
+@media (max-width: 900px) {
+  .editor-preview {
+    grid-template-columns: 1fr;
+  }
+
+  .sidebar {
+    display: none;
+  }
+
+  .main-content {
+    padding: 20px;
+  }
+}
+/* ===============================
+   VIEW TOGGLE
+================================ */
+.view-toggle {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin: 20px 0;
+}
+
+.view-toggle button {
+  background: #111;
+  border: 1px solid #333;
+  color: #aaa;
+  padding: 6px 14px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.view-toggle button.active {
+  background: #fff;
+  color: #000;
+  font-weight: 600;
+}
+
+/* ===============================
+   ADJUSTABLE LAYOUT MODES
+================================ */
+.editor-preview.split {
+  grid-template-columns: 1fr 1fr;
+}
+
+.editor-preview.preview {
+  grid-template-columns: 1fr;
+}
+
+.editor-preview.preview .code-editor {
+  display: none;
+}
+
+.editor-preview.editor {
+  grid-template-columns: 1fr;
+}
+
+.editor-preview.editor .preview-frame {
+  display: none;
+}
